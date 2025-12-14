@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>GPT-2 Web Inference</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>GPT-2 Inference Web App</h1>
+
+      <label for="prompt">Enter Prompt:</label>
+      <textarea
+        id="prompt"
+        rows="4"
+        placeholder="Type your input..."
+      ></textarea>
+
+      <label for="model-select">Select Model:</label>
+      <select id="model-select">
+        <option value="pretrained">Pretrained GPT-2</option>
+        <option value="finetuned">Fine-tuned GPT-2</option>
+        <option value="earlyexit">Early-exit GPT-2</option>
+      </select>
+
+      <button onclick="runInference()">Generate</button>
+
+      <h2>Generated Response:</h2>
+      <div id="output" class="output-box">Waiting for output...</div>
+
+      <h2>Memory & Energy Usage:</h2>
+      <table id="usage-table">
+        <thead>
+          <tr>
+            <th>Layer</th>
+            <th>Memory (MB)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Will be filled dynamically -->
+        </tbody>
+      </table>
+
+      <div id="energy-info">Energy Consumption: -- kg CO₂</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
