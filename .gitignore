@@ -1,2 +1,4 @@
 backend/early_exit_model/classifier.pt
 backend/saved_model/model.safetensors
+backend/early_exit_model/classifier.pt
+backend/saved_model/model.safetensors
